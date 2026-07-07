@@ -1,0 +1,6 @@
+{
+  "name": "Acento - Իսպաներենի խորացված դասընթաց",
+  "description": "Իսպաներենի քերականության ինտերակտիվ խորացված դասընթաց՝ սեռեր, համաձայնեցում, հոդեր և շեշտադրության կանոններ։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
